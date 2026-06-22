@@ -1,0 +1,63 @@
+/* adoption.css */
+.adoption-hero {
+  background: linear-gradient(135deg, #2b6b2f, #5f8b5c);
+  border-radius: 40px;
+  margin: 40px auto;
+  max-width: 1200px;
+  padding: 50px 30px;
+  text-align: center;
+  color: white;
+}
+.adoption-hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+}
+.steps-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto 50px;
+  padding: 0 20px;
+}
+.step-card {
+  background: white;
+  border-radius: 32px;
+  padding: 30px 25px;
+  text-align: center;
+  transition: all 0.3s;
+  box-shadow: 0 10px 25px -8px rgba(0,0,0,0.1);
+}
+.step-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 30px -12px rgba(0,0,0,0.15);
+}
+.step-number {
+  width: 50px;
+  height: 50px;
+  background: #5f8b5c;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin: 0 auto 20px;
+}
+.step-card i {
+  font-size: 2.5rem;
+  color: #5f8b5c;
+  margin-bottom: 20px;
+}
+.step-card h3 {
+  margin-bottom: 12px;
+}
+.contact-block {
+  background: #eef3e8;
+  border-radius: 40px;
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 30px;
+  text-align: center;
+}

@@ -1,0 +1,364 @@
+/* ----- ТЕКСТОВИЙ БЛОК ----- */
+.hero-text {
+  max-width: 800px;
+  margin: 80px auto 60px;
+  text-align: center;
+  padding: 0 20px;
+}
+.hero-badge {
+  display: inline-block;
+  background: #eef3e8;
+  padding: 6px 18px;
+  border-radius: 40px;
+  font-size: 0.85rem;
+  letter-spacing: 1px;
+  margin-bottom: 20px;
+  color: #2b6b2f;
+  font-weight: 600;
+}
+.hero-text h1 {
+  font-size: 3.5rem;
+  font-weight: 800;
+  margin-bottom: 20px;
+  color: #2d3e2b;
+  line-height: 1.2;
+}
+.hero-text p {
+  font-size: 1.2rem;
+  color: #4a5e47;
+  margin-bottom: 30px;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.hero-buttons {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  flex-wrap: wrap;
+  position: relative;
+  min-height: 60px;
+}
+
+/* Контейнер для кнопок категорій (абсолютне позиціонування замість кнопки) */
+.category-buttons {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  flex-wrap: nowrap;      /* Забороняємо перенесення на новий рядок */
+  gap: 12px;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.4s ease, transform 0.4s ease;
+  pointer-events: none;
+  z-index: 5;
+}
+.category-buttons.show {
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: all;
+}
+
+/* Стилі кнопок категорій */
+.btn-category {
+  display: inline-block;
+  background: #5f8b5c;
+  color: white;
+  padding: 10px 24px;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1rem;
+  transition: all 0.3s;
+  opacity: 0;
+  transform: translateX(-25px);   /* виїжджають зліва */
+  animation: fadeInLeft 0.4s forwards;
+  animation-delay: calc(var(--i, 0) * 0.08s);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  white-space: nowrap;
+}
+.btn-category:nth-child(1) { --i: 1; }
+.btn-category:nth-child(2) { --i: 2; }
+.btn-category:nth-child(3) { --i: 3; }
+.btn-category:nth-child(4) { --i: 4; }
+
+@keyframes fadeInLeft {
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.btn-category:hover {
+  background: #2b6b2f;
+  transform: translateY(-3px);
+  box-shadow: 0 6px 14px rgba(43,107,47,0.3);
+}
+
+/* Якщо екрани дуже вузькі – дозволяємо перенесення */
+@media (max-width: 700px) {
+  .category-buttons {
+    flex-wrap: wrap;
+  }
+  .btn-category {
+    white-space: normal;
+    padding: 8px 16px;
+    font-size: 0.9rem;
+  }
+}
+/* Випадаюче меню для кнопки "До всіх тварин" */
+.dropdown-custom {
+  position: relative;
+  display: inline-block;
+  z-index: 150; /* вище, ніж контент */
+}
+.dropdown-toggle {
+  cursor: pointer;
+}
+.dropdown-menu-custom {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 15px 30px -10px rgba(0,0,0,0.25);
+  min-width: 200px;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-10px);
+  transition: all 0.3s ease;
+  z-index: 200; /* високий z-index, щоб бути поверх статистики */
+  overflow: hidden;
+  border: 1px solid #e2e8db;
+}
+.dropdown-custom.show .dropdown-menu-custom {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(8px);
+}
+.dropdown-menu-custom a {
+  display: block;
+  padding: 14px 20px;
+  color: #2d3e2b;
+  text-decoration: none;
+  transition: background 0.2s, padding-left 0.2s;
+  font-weight: 500;
+  border-bottom: 1px solid #f0f2ea;
+}
+.dropdown-menu-custom a:last-child { border-bottom: none; }
+.dropdown-menu-custom a:hover {
+  background: #eef3e8;
+  padding-left: 28px;
+  color: #2b6b2f;
+}
+/* Статистика */
+.stats {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+  margin: 60px auto;
+  max-width: 1100px;
+  padding: 0 20px;
+  position: relative;
+  z-index: 10;
+}
+.stat-item {
+  text-align: center;
+  background: rgba(255,255,255,0.8);
+  backdrop-filter: blur(8px);
+  border-radius: 60px;
+  padding: 25px 40px;
+  min-width: 180px;
+  transition: 0.3s;
+  border: 1px solid rgba(95,139,92,0.2);
+}
+.stat-item:hover {
+  transform: translateY(-6px);
+  background: white;
+  box-shadow: 0 15px 30px -12px rgba(0,0,0,0.1);
+}
+.stat-number {
+  font-size: 2.8rem;
+  font-weight: 800;
+  color: #2b6b2f;
+}
+.stat-label {
+  font-size: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-weight: 500;
+}
+/* Чому ми */
+.why-us {
+  background: linear-gradient(120deg, #eef3e8, #e3ecd9);
+  border-radius: 60px;
+  margin: 50px 30px;
+  padding: 60px 30px;
+  box-shadow: 0 10px 30px -15px rgba(0,0,0,0.05);
+}
+.features {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+  margin-top: 40px;
+}
+.feature {
+  text-align: center;
+  max-width: 300px;
+  background: white;
+  padding: 35px 25px;
+  border-radius: 40px;
+  transition: all 0.3s;
+  box-shadow: 0 10px 20px -8px rgba(0,0,0,0.05);
+}
+.feature:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 30px -12px rgba(0,0,0,0.15);
+}
+.feature i {
+  font-size: 3rem;
+  color: #5f8b5c;
+  margin-bottom: 20px;
+}
+.feature h3 {
+  font-size: 1.5rem;
+  margin-bottom: 12px;
+}
+/* Картки категорій */
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: center;
+  max-width: 1300px;
+  margin: 0 auto 60px;
+  padding: 0 20px;
+}
+.card {
+  width: 300px;
+  background: white;
+  border-radius: 32px;
+  overflow: hidden;
+  transition: all 0.4s;
+  box-shadow: 0 15px 30px -12px rgba(0,0,0,0.1);
+  border: 1px solid #e0e8d9;
+}
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 25px 40px -15px rgba(0,0,0,0.2);
+}
+.card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  transition: transform 0.5s;
+}
+.card:hover img {
+  transform: scale(1.03);
+}
+.card-body {
+  padding: 24px 20px;
+  text-align: center;
+}
+.card-body h3 {
+  font-size: 1.6rem;
+  margin-bottom: 8px;
+  color: #2b6b2f;
+}
+/* Новини */
+.news-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: center;
+  max-width: 1300px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+.news-card {
+  background: white;
+  border-radius: 32px;
+  width: 320px;
+  padding: 28px;
+  transition: 0.3s;
+  border: 1px solid #e2e8db;
+}
+.news-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 30px -12px rgba(0,0,0,0.08);
+}
+.news-date {
+  color: #5f8b5c;
+  font-size: 0.85rem;
+  margin-bottom: 12px;
+}
+.news-card h3 {
+  font-size: 1.35rem;
+  margin-bottom: 12px;
+}
+/* Відгуки */
+.testimonials {
+  max-width: 1200px;
+  margin: 60px auto;
+  padding: 0 20px;
+}
+.testimonial-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: center;
+  margin-top: 40px;
+}
+.testimonial-card {
+  background: white;
+  border-radius: 36px;
+  padding: 30px;
+  width: 320px;
+  box-shadow: 0 15px 30px -12px rgba(0,0,0,0.08);
+  transition: 0.3s;
+}
+.testimonial-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 25px 35px -12px rgba(0,0,0,0.12);
+}
+.testimonial-card i.fa-quote-left {
+  color: #5f8b5c;
+  font-size: 1.8rem;
+  margin-bottom: 15px;
+  display: block;
+  opacity: 0.7;
+}
+.testimonial-card p {
+  font-style: italic;
+  margin-bottom: 20px;
+  line-height: 1.5;
+}
+.testimonial-card h4 {
+  color: #2b6b2f;
+  font-weight: 600;
+}
+/* Анімації при скролі */
+.fade-up {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+.fade-up.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+.scale-in {
+  opacity: 0;
+  transform: scale(0.92);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+.scale-in.visible {
+  opacity: 1;
+  transform: scale(1);
+}

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Контакти — Fuzzy Friends</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/contacts.css">
+</head>
+<body>
+<div class="overlay" id="overlay"></div>
+<header>
+  <div class="menu-icon" id="menuIcon"><div></div><div></div><div></div></div>
+  <div class="logo"><a href="index.html">🐾 Fuzzy Friends</a></div>
+  <div style="width:36px;"></div>
+</header>
+<nav id="sideMenu">
+  <a href="index.html"><i class="fas fa-home"></i> Головна</a>
+  <button class="dropdown-btn"><i class="fas fa-paw"></i> Тварини <i class="fas fa-chevron-down" style="float:right; font-size:0.8rem;"></i></button>
+  <div class="dropdown-container">
+    <a href="cats.html"><i class="fas fa-cat"></i> Котики</a>
+    <a href="dogs.html"><i class="fas fa-dog"></i> Собаки</a>
+    <a href="birds.html"><i class="fas fa-dove"></i> Птахи</a>
+    <a href="rodents.html"><i class="fas fa-mouse"></i> Гризуни</a>
+  </div>
+  <a href="contacts.html"><i class="fas fa-phone-alt"></i> Контакти</a>
+  <a href="form.html"><i class="fas fa-file-alt"></i> Анкета</a>
+  <a href="rules.html"><i class="fas fa-gavel"></i> Правила</a>
+  <a href="adoption.html"><i class="fas fa-heart"></i> Умови забирання</a>
+</nav>
+
+<main class="contacts-main">
+  <div class="contacts-hero fade-up">
+    <h1>📞 Зв'яжіться з нами</h1>
+    <p>Ми завжди поруч, щоб відповісти на ваші запитання</p>
+  </div>
+
+  <div class="contacts-grid">
+    <div class="contact-info fade-up">
+      <div class="info-card"><i class="fas fa-map-marker-alt"></i><h3>Адреса</h3><p>вул. Шевченка 13, Трускавець</p></div>
+      <div class="info-card"><i class="fas fa-phone-alt"></i><h3>Телефон</h3><p><a href="tel:+380678953253">+38 067 895 3253</a></p></div>
+      <div class="info-card"><i class="fas fa-envelope"></i><h3>Email</h3><p><a href="mailto:fuzzyfriends@gmail.com">fuzzyfriends@gmail.com</a></p></div>
+      <div class="info-card"><i class="fas fa-clock"></i><h3>Графік роботи</h3><p>Пн-Нд: 10:00 – 18:00</p></div>
+    </div>
+
+    <div class="contact-form-wrapper fade-up">
+      <h2><i class="fas fa-paper-plane"></i> Швидкий зв'язок</h2>
+      <form id="quickContactForm">
+        <div class="input-group"><input type="text" id="quickName" required placeholder=" "><label>Ваше ім'я</label></div>
+        <div class="input-group"><input type="email" id="quickEmail" required placeholder=" "><label>Email</label></div>
+        <div class="input-group"><textarea id="quickMessage" rows="4" required placeholder=" "></textarea><label>Повідомлення</label></div>
+        <button type="submit" class="btn btn-submit">Надіслати <i class="fas fa-arrow-right"></i></button>
+      </form>
+    </div>
+  </div>
+
+  <div class="map-section fade-up">
+    <h2>Як нас знайти?</h2>
+    <div class="map-container">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2100.0!2d23.5!3d49.3!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDnCsDE4JzAwLjAiTiAyM8KwMzAnMDAuMCJF!5e0!3m2!1suk!2sua!4v1650000000000!5m2!1suk!2sua" width="100%" height="300" style="border:0;" allowfullscreen loading="lazy"></iframe>
+    </div>
+  </div>
+
+  <div class="staff-section fade-up">
+    <h2>👩‍⚕️ Наші співробітники</h2>
+    <div class="staff-grid">
+      <div class="staff-card"><i class="fas fa-user-md"></i><h3>Анна</h3><p>Ветеринар, 15 років</p><p><i class="fas fa-phone"></i> 0981355487</p><p><i class="fas fa-envelope"></i> anna@fuzzyfriends.org</p></div>
+      <div class="staff-card"><i class="fas fa-user-nurse"></i><h3>Олена</h3><p>Медсестра, 10 років</p><p><i class="fas fa-phone"></i> 0675432231</p><p><i class="fas fa-envelope"></i> olena@fuzzyfriends.org</p></div>
+      <div class="staff-card"><i class="fas fa-brain"></i><h3>Михайло</h3><p>Зоопсихолог, 8 років</p><p><i class="fas fa-phone"></i> 0971234567</p><p><i class="fas fa-envelope"></i> mykhailo@fuzzyfriends.org</p></div>
+    </div>
+  </div>
+
+  <div class="social-section fade-up">
+    <h3>Ми в соціальних мережах</h3>
+    <div class="social-links-large">
+      <a href="#"><i class="fab fa-facebook-f"></i></a>
+      <a href="#"><i class="fab fa-instagram"></i></a>
+      <a href="#"><i class="fab fa-youtube"></i></a>
+      <a href="#"><i class="fab fa-tiktok"></i></a>
+      <a href="#"><i class="fab fa-telegram-plane"></i></a>
+    </div>
+  </div>
+</main>
+
+<footer class="footer-modern">
+  <div class="footer-container">
+    <div class="footer-col"><h3>Fuzzy Friends</h3><p>Притулок для тварин з 2015 року.</p><div class="social-links"><a href="#"><i class="fab fa-facebook-f"></i></a><a href="#"><i class="fab fa-instagram"></i></a><a href="#"><i class="fab fa-youtube"></i></a><a href="#"><i class="fab fa-tiktok"></i></a></div></div>
+    <div class="footer-col"><h3>Навігація</h3><a href="index.html">🏠 Головна</a><a href="cats.html">🐱 Котики</a><a href="dogs.html">🐶 Собаки</a><a href="birds.html">🐦 Птахи</a><a href="rodents.html">🐭 Гризуни</a><a href="contacts.html">Контакти</a></div>
+    <div class="footer-col"><h3>Інформація</h3><a href="rules.html">Правила притулку</a><a href="adoption.html">Як забрати тваринку</a><a href="form.html">Анкета на зустріч</a></div>
+    <div class="footer-col"><h3>Контакти</h3><p><i class="fas fa-phone-alt"></i> +38 067 895 3253</p><p><i class="fas fa-envelope"></i> fuzzyfriends@gmail.com</p><p><i class="fas fa-map-marker-alt"></i> вул. Шевченка 13, Трускавець</p></div>
+  </div>
+  <div class="copyright"><p>© 2025 Fuzzy Friends Shelter. Всі права захищено.</p></div>
+</footer>
+
+<script src="js/menu.js"></script>
+<script src="js/contacts.js"></script>
+</body>
+</html>

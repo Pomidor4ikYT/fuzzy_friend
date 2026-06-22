@@ -1,0 +1,70 @@
+.rules-hero {
+  background: linear-gradient(135deg, #2b6b2f, #5f8b5c);
+  border-radius: 40px;
+  margin: 40px auto;
+  max-width: 1200px;
+  padding: 50px 30px;
+  text-align: center;
+  color: white;
+}
+.rules-hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+}
+.rules-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: 50px auto;
+  padding: 0 20px;
+}
+.rule-card {
+  background: white;
+  border-radius: 32px;
+  padding: 35px 25px;
+  text-align: center;
+  transition: all 0.3s;
+  box-shadow: 0 10px 25px -8px rgba(0,0,0,0.1);
+}
+.rule-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 30px -12px rgba(0,0,0,0.15);
+}
+.rule-card i {
+  font-size: 2.5rem;
+  color: #5f8b5c;
+  margin-bottom: 20px;
+}
+.rule-card h3 {
+  margin-bottom: 12px;
+  font-size: 1.4rem;
+}
+.rule-card p {
+  color: #4a5e47;
+  line-height: 1.5;
+}
+.rules-footer-block {
+  background: #eef3e8;
+  border-radius: 40px;
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 30px;
+  text-align: center;
+}
+.rules-footer-block p {
+  margin-bottom: 20px;
+  font-size: 1.1rem;
+}
+.fade-up {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+.fade-up.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+@media (max-width: 700px) {
+  .rules-hero h1 { font-size: 2rem; }
+}

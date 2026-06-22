@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Анкета — Fuzzy Friends</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/form.css">
+</head>
+<body>
+<div class="overlay" id="overlay"></div>
+<header>
+  <div class="menu-icon" id="menuIcon"><div></div><div></div><div></div></div>
+  <div class="logo"><a href="index.html">🐾 Fuzzy Friends</a></div>
+  <div style="width:36px;"></div>
+</header>
+<nav id="sideMenu">
+  <a href="index.html"><i class="fas fa-home"></i> Головна</a>
+  <button class="dropdown-btn"><i class="fas fa-paw"></i> Тварини <i class="fas fa-chevron-down" style="float:right; font-size:0.8rem;"></i></button>
+  <div class="dropdown-container">
+    <a href="cats.html"><i class="fas fa-cat"></i> Котики</a>
+    <a href="dogs.html"><i class="fas fa-dog"></i> Собаки</a>
+    <a href="birds.html"><i class="fas fa-dove"></i> Птахи</a>
+    <a href="rodents.html"><i class="fas fa-mouse"></i> Гризуни</a>
+  </div>
+  <a href="contacts.html"><i class="fas fa-phone-alt"></i> Контакти</a>
+  <a href="form.html"><i class="fas fa-file-alt"></i> Анкета</a>
+  <a href="rules.html"><i class="fas fa-gavel"></i> Правила</a>
+  <a href="adoption.html"><i class="fas fa-heart"></i> Умови забирання</a>
+</nav>
+
+<div class="form-container">
+  <h2>📝 Анкета на зустріч</h2>
+  <form id="mainForm">
+    <div class="form-group"><label>Ім'я</label><input type="text" id="name" required></div>
+    <div class="form-group"><label>Прізвище</label><input type="text" id="surname" required></div>
+    <div class="form-group"><label>Телефон</label><input type="tel" id="phone" required></div>
+    <div class="form-group"><label>Email</label><input type="email" id="email" required></div>
+    <div class="form-group"><label>Бажана дата зустрічі</label><input type="date" id="date" required></div>
+    <div class="form-group"><label>Час (10:00-13:00 або 14:00-18:00)</label><input type="time" id="time" required></div>
+    <div class="form-group"><label>Ім'я тваринки</label><input type="text" id="petname" placeholder="Мурчик" required></div>
+    <div class="checkbox-group"><input type="checkbox" id="agree" required> <label>Погоджуюсь з правилами притулку</label></div>
+    <button type="submit" class="btn btn-block">Надіслати заявку</button>
+  </form>
+</div>
+
+<footer class="footer-modern">
+  <div class="footer-container">
+    <div class="footer-col"><h3>Fuzzy Friends</h3><p>Притулок для тварин з 2015 року.</p><div class="social-links"><a href="#"><i class="fab fa-facebook-f"></i></a><a href="#"><i class="fab fa-instagram"></i></a><a href="#"><i class="fab fa-youtube"></i></a><a href="#"><i class="fab fa-tiktok"></i></a></div></div>
+    <div class="footer-col"><h3>Навігація</h3><a href="index.html">🏠 Головна</a><a href="cats.html">🐱 Котики</a><a href="dogs.html">🐶 Собаки</a><a href="birds.html">🐦 Птахи</a><a href="rodents.html">🐭 Гризуни</a><a href="contacts.html">Контакти</a></div>
+    <div class="footer-col"><h3>Інформація</h3><a href="rules.html">Правила притулку</a><a href="adoption.html">Як забрати тваринку</a><a href="form.html">Анкета на зустріч</a></div>
+    <div class="footer-col"><h3>Контакти</h3><p><i class="fas fa-phone-alt"></i> +38 067 895 3253</p><p><i class="fas fa-envelope"></i> fuzzyfriends@gmail.com</p><p><i class="fas fa-map-marker-alt"></i> вул. Шевченка 13, Трускавець</p></div>
+  </div>
+  <div class="copyright"><p>© 2025 Fuzzy Friends Shelter. Всі права захищено.</p></div>
+</footer>
+
+<script src="js/menu.js"></script>
+<script src="js/form-handler.js"></script>
+</body>
+</html>

@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fuzzy Friends | Сучасний притулок для тварин</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/home.css">
+</head>
+<body>
+<div class="overlay" id="overlay"></div>
+<header>
+  <div class="menu-icon" id="menuIcon"><div></div><div></div><div></div></div>
+  <div class="logo"><a href="index.html">🐾 Fuzzy Friends</a></div>
+  <div style="width:36px;"></div>
+</header>
+<nav id="sideMenu">
+  <a href="index.html"><i class="fas fa-home"></i> Головна</a>
+  <button class="dropdown-btn"><i class="fas fa-paw"></i> Тварини <i class="fas fa-chevron-down" style="float:right; font-size:0.8rem;"></i></button>
+  <div class="dropdown-container">
+    <a href="cats.html"><i class="fas fa-cat"></i> Котики</a>
+    <a href="dogs.html"><i class="fas fa-dog"></i> Собаки</a>
+    <a href="birds.html"><i class="fas fa-dove"></i> Птахи</a>
+    <a href="rodents.html"><i class="fas fa-mouse"></i> Гризуни</a>
+  </div>
+  <a href="contacts.html"><i class="fas fa-phone-alt"></i> Контакти</a>
+  <a href="form.html"><i class="fas fa-file-alt"></i> Анкета</a>
+  <a href="rules.html"><i class="fas fa-gavel"></i> Правила</a>
+  <a href="adoption.html"><i class="fas fa-heart"></i> Умови забирання</a>
+</nav>
+
+<!-- Текстовий блок -->
+<div class="hero-text fade-up">
+  <span class="hero-badge">Подаруй дім</span>
+  <h1>Врятуй друга <br>знайди родину</h1>
+  <p>Кожна тварина заслуговує на любов і турботу. Тисячі улюбленців чекають на тебе.</p>
+  <div class="hero-buttons">
+    <div class="dropdown-custom">
+      <button class="btn btn-light dropdown-toggle" id="animalDropdownBtn">До всіх тварин</button>
+      <div class="category-buttons" id="categoryButtons">
+        <a href="cats.html" class="btn-category">🐱 Котики</a>
+        <a href="dogs.html" class="btn-category">🐶 Собаки</a>
+        <a href="birds.html" class="btn-category">🐦 Птахи</a>
+        <a href="rodents.html" class="btn-category">🐭 Гризуни</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Статистика -->
+<div class="stats fade-up">
+  <div class="stat-item"><div class="stat-number">250+</div><div class="stat-label">Врятованих тварин</div></div>
+  <div class="stat-item"><div class="stat-number">120</div><div class="stat-label">Щасливих родин</div></div>
+  <div class="stat-item"><div class="stat-number">15</div><div class="stat-label">Волонтерів</div></div>
+</div>
+
+<!-- Чому ми -->
+<div class="why-us fade-up">
+  <h2 class="section-title" style="margin-top:0;">Чому обирають нас</h2>
+  <div class="features">
+    <div class="feature"><i class="fas fa-heartbeat"></i><h3>Здоров'я тварин</h3><p>Всі тварини вакциновані, стерилізовані та отримують регулярний медичний догляд.</p></div>
+    <div class="feature"><i class="fas fa-hand-holding-heart"></i><h3>Відповідальне усиновлення</h3><p>Ми перевіряємо умови майбутнього дому та допомагаємо адаптуватися.</p></div>
+    <div class="feature"><i class="fas fa-users"></i><h3>Підтримка 24/7</h3><p>Після усиновлення ви завжди можете звернутися за порадою до наших спеціалістів.</p></div>
+  </div>
+</div>
+
+<!-- Категорії тварин -->
+<h2 class="section-title fade-up">Наші друзі, які чекають на тебе</h2>
+<div class="cards">
+  <div class="card scale-in"><img src="assets/images/cat1.jpg" alt="Котик"><div class="card-body"><h3>Котики</h3><p>Ласкаві, грайливі</p><a href="cats.html" class="btn">Познайомитись</a></div></div>
+  <div class="card scale-in"><img src="assets/images/dog1.jpg" alt="Собака"><div class="card-body"><h3>Собаки</h3><p>Вірні друзі</p><a href="dogs.html" class="btn">Познайомитись</a></div></div>
+  <div class="card scale-in"><img src="assets/images/bird1.jpg" alt="Птах"><div class="card-body"><h3>Птахи</h3><p>Яскраві, співучі</p><a href="birds.html" class="btn">Познайомитись</a></div></div>
+  <div class="card scale-in"><img src="assets/images/rod1.jpg" alt="Гризун"><div class="card-body"><h3>Гризуни</h3><p>Маленькі, кумедні</p><a href="rodents.html" class="btn">Познайомитись</a></div></div>
+</div>
+
+<!-- Новини -->
+<h2 class="section-title fade-up">Останні новини</h2>
+<div class="news-grid fade-up">
+  <div class="news-card"><div class="news-date"><i class="far fa-calendar-alt"></i> 15 травня 2025</div><h3>Акція «Вакцинація за півціни»</h3><p>Весь червень – щеплення для котів та собак зі знижкою 50%. Запис за телефоном.</p></div>
+  <div class="news-card"><div class="news-date"><i class="far fa-calendar-alt"></i> 02 травня 2025</div><h3>Нові мешканці: пухнасті кролики</h3><p>До притулку завітали 3 декоративні кролики. Вони вже чекають на турботливих господарів.</p></div>
+  <div class="news-card"><div class="news-date"><i class="far fa-calendar-alt"></i> 20 квітня 2025</div><h3>Дякуємо волонтерам!</h3><p>За місяць наша команда провела 10 виїздів та допомогла 25 тваринам знайти родину.</p></div>
+</div>
+
+<!-- Відгуки -->
+<div class="testimonials">
+  <h2 class="section-title fade-up">Що кажуть наші всиновлювачі</h2>
+  <div class="testimonial-grid">
+    <div class="testimonial-card scale-in"><i class="fas fa-quote-left"></i><p>Завдяки Happy Animal ми знайшли свого Мурчика. Дуже вдячні за турботу та професійний підхід!</p><h4>— Оксана, м. Львів</h4></div>
+    <div class="testimonial-card scale-in"><i class="fas fa-quote-left"></i><p>Нам допомогли обрати активного песика, який став найкращим другом для нашої дитини. Дякуємо!</p><h4>— Андрій, м. Київ</h4></div>
+    <div class="testimonial-card scale-in"><i class="fas fa-quote-left"></i><p>Чудовий притулок, чисто, затишно. Персонал любить тварин і знає все про кожного.</p><h4>— Тетяна, м. Трускавець</h4></div>
+  </div>
+</div>
+
+<footer class="footer-modern">
+  <div class="footer-container">
+    <div class="footer-col">
+      <h3>Fuzzy Friends</h3>
+      <p>Притулок для тварин з 2015 року. Ми даруємо другий шанс на щасливе життя.</p>
+      <div class="social-links">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-youtube"></i></a>
+        <a href="#"><i class="fab fa-tiktok"></i></a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h3>Навігація</h3>
+      <a href="index.html">🏠 Головна</a>
+      <a href="cats.html">🐱 Котики</a>
+      <a href="dogs.html">🐶 Собаки</a>
+      <a href="birds.html">🐦 Птахи</a>
+      <a href="rodents.html">🐭 Гризуни</a>
+      <a href="contacts.html">Контакти</a>
+    </div>
+    <div class="footer-col">
+      <h3>Інформація</h3>
+      <a href="rules.html">Правила притулку</a>
+      <a href="adoption.html">Як забрати тваринку</a>
+      <a href="form.html">Анкета на зустріч</a>
+    </div>
+    <div class="footer-col">
+      <h3>Контакти</h3>
+      <p><i class="fas fa-phone-alt"></i> +38 067 895 3253</p>
+      <p><i class="fas fa-envelope"></i> fuzzyfriends@gmail.com</p>
+      <p><i class="fas fa-map-marker-alt"></i> вул. Шевченка 13, Трускавець</p>
+    </div>
+  </div>
+  <div class="copyright">
+    <p>© 2025 Fuzzy Friends Shelter. Всі права захищено.</p>
+  </div>
+</footer>
+
+<script src="js/menu.js"></script>
+<script src="js/home.js"></script>
+</body>
+</html>
